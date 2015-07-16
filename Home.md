@@ -4,7 +4,7 @@ Un URL Shortener è un servizio web il cui scopo è ridurre l’indirizzo di una
 
 ##Indice
 * Introduzione
-  * Storia e motivazioni del contesto
+  * [Storia e motivazione del contesto](https://github.com/GruppoPBDMNG-7/shortify.me/wiki/Storia-e-motivazione-del-contesto)
   * Analisi delle funzionalità
   * Analisi dei costi delle operazioni
   * Modello dei dati
